@@ -33,7 +33,7 @@ dev = [
 ]
 llms = [
   "langchain-openai>=0.3,<1",
-  "langchain-anthropic>=0.3,<1",
+  "langchain-anthropic>=0.3,<2",
   "langchain-google-genai>=2.1,<3",
   "langchain-groq>=0.2,<1",
 ]
