@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f7f8f5;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #17211b;
+  background:
+    radial-gradient(circle at 82% -8%, rgba(212, 235, 184, 0.5), transparent 34rem),
+    radial-gradient(circle at -5% 65%, rgba(255, 224, 178, 0.32), transparent 28rem),
+    #f7f8f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(23, 107, 69, 0.35);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: white;
+  background: #0f6f40;
+}
+
+.premium-grid {
+  background-image:
+    linear-gradient(rgba(15, 111, 64, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 111, 64, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.thinking-dot {
+  animation: pulse-dot 1.2s ease-in-out infinite;
+}
+
+.thinking-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.thinking-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

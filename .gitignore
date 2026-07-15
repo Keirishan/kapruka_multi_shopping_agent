@@ -1,0 +1,44 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+.coverage
+.coverage.*
+htmlcov/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+.next/
+.corepack/
+.pnpm-store/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Local project documents
+/docs/
+
+# Runtime data and logs
+*.log
+chroma-data/
+mysql-data/
+redis-data/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
